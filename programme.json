@@ -1,6 +1,6 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-11-27T21:30:09+01:00",
+  "asOf": "2026-11-28T17:20:08+01:00",
   "upcoming": [
     {
       "at": "2026-11-28T22:00:00+01:00",
@@ -75,10 +75,28 @@
       "url": "/sofa/"
     },
     {
+      "at": "2026-12-07T17:00:00+01:00",
+      "series": "MARS",
+      "title": "We Said Hello to Earth. Nobody Answered. [Manga Dub]",
+      "url": "/mars/"
+    },
+    {
       "at": "2026-12-07T18:00:00+01:00",
       "series": "BRACKS · The fights",
       "title": "Everything I know, I learned from right-handers. He leads with the left.",
       "url": "/bracks-manga/"
+    },
+    {
+      "at": "2026-12-07T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV said every cadet stood tall. Two of us watched it lying down.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-08T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "TV wanted her to say Thirty with feeling. She said it the same way 22 times.",
+      "url": "/late-show/"
     },
     {
       "at": "2026-12-09T20:00:00+01:00",
@@ -87,10 +105,40 @@
       "url": "/outbound/"
     },
     {
+      "at": "2026-12-09T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV said our cadets came home without a scratch. Our lamp had met a rock.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-10T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "She kept the taped glove for 56 years. He remembered it in two words.",
+      "url": "/late-show/"
+    },
+    {
       "at": "2026-12-11T18:00:00+01:00",
       "series": "BRACKS · The fights",
       "title": "Five years ago I won a room and never said what I did with it. Tonight he knows.",
       "url": "/bracks-manga/"
+    },
+    {
+      "at": "2026-12-11T20:00:00+01:00",
+      "series": "ZYKLUS · Anime",
+      "title": "A man lifted my lid and looked right at me. He wrote down curtains.",
+      "url": "/zyklus/"
+    },
+    {
+      "at": "2026-12-11T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV filled the Belt with gold rocks. Ours had one rock, and we hit it.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-12T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "She built TV's packed gold Belt. Every night she secretly cleared a lane.",
+      "url": "/late-show/"
     },
     {
       "at": "2026-12-13T21:00:00+01:00",
