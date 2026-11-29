@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-11-28T21:30:05+01:00",
+  "asOf": "2026-11-29T17:20:08+01:00",
   "upcoming": [
-    {
-      "at": "2026-11-28T22:00:00+01:00",
-      "series": "Pip’s Late Show",
-      "title": "TV missed the rescue and filmed a falling banner. A hero was inside it.",
-      "url": "/late-show/"
-    },
     {
       "at": "2026-11-29T21:00:00+01:00",
       "series": "Please Mind the Sofa",
@@ -153,16 +147,118 @@
       "url": "/bracks-manga/"
     },
     {
+      "at": "2026-12-14T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV said one shot saved twelve miners. That shot turned their door into a blade.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-15T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "TV told Mars not one hand trembled. She held hers up on air, still shaking.",
+      "url": "/late-show/"
+    },
+    {
+      "at": "2026-12-16T20:00:00+01:00",
+      "series": "THE OUTBOUND",
+      "title": "My claw jammed their wheel as our ice broke. One word would have cut us free.",
+      "url": "/outbound/"
+    },
+    {
+      "at": "2026-12-16T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV said everything was excellent. The man at monitor four cut it to static.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-17T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "Mars nearly watched us get crushed live. He gave them 40 seconds of static.",
+      "url": "/late-show/"
+    },
+    {
       "at": "2026-12-18T18:00:00+01:00",
       "series": "BRACKS · The fights",
       "title": "Last night to qualify for the Games: one fight and one race. I'm not a runner.",
       "url": "/bracks-manga/"
     },
     {
+      "at": "2026-12-18T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV replayed his medal in slow motion. It cut the reprimand right before it.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-19T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "She tied the Commodore's medal ribbon on live TV. It's been crooked for 56 years.",
+      "url": "/late-show/"
+    },
+    {
       "at": "2026-12-20T21:00:00+01:00",
       "series": "Please Mind the Sofa",
       "title": "Her complaint line was too quiet. Then her husband complained about himself.",
       "url": "/sofa/"
+    },
+    {
+      "at": "2026-12-21T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV filled Earth's ninety seconds of silence with a choir. Out there, it was hiss.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-22T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "Earth answered with ninety seconds of hiss. He sang a choir over it, forty times.",
+      "url": "/late-show/"
+    },
+    {
+      "at": "2026-12-23T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV read our cards home and made us heroes. Mine said: I broke a lamp. Send socks.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-24T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "He'd never played his tape from 2705 on air. Tonight eight old guests rang in.",
+      "url": "/late-show/"
+    },
+    {
+      "at": "2026-12-25T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "Beam said the cadets had earned a year of sitting down. They were asleep already.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-26T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "Her light said both clamps were closed. A girl at the window saw one wasn't.",
+      "url": "/late-show/"
+    },
+    {
+      "at": "2026-12-28T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV rebuilt our landing on a foam Earth. We never landed. A man inside held it up.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-29T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "My friend sat on a foam Earth on live TV. Our guest was inside, holding it up.",
+      "url": "/late-show/"
+    },
+    {
+      "at": "2026-12-30T22:00:00+01:00",
+      "series": "Victory Window",
+      "title": "TV counted down its five favourite victories. We watched and corrected every one.",
+      "url": "/victory-window/"
+    },
+    {
+      "at": "2026-12-31T22:00:00+01:00",
+      "series": "Pip’s Late Show",
+      "title": "He cut thirteen medals for his guests. The fourteenth went to whoever's listening.",
+      "url": "/late-show/"
     }
   ],
   "note": "Upcoming = episodes actually scheduled on YouTube. Weekly grid = regular slots."
