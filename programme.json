@@ -1,19 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-01T21:30:07+01:00",
+  "asOf": "2026-12-02T17:20:05+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-01T21:55:00+01:00",
-      "series": "Victory Window",
-      "title": "The medal got a cushion and a tiny canopy. The hero still had to push it.",
-      "url": "/victory-window/"
-    },
-    {
-      "at": "2026-12-01T22:00:00+01:00",
-      "series": "Pip’s Late Show",
-      "title": "TV said the children stood ready. Their driver had told them all to sit down.",
-      "url": "/late-show/"
-    },
     {
       "at": "2026-12-02T20:00:00+01:00",
       "series": "THE OUTBOUND",
