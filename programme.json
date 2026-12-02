@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-02T19:20:07+01:00",
+  "asOf": "2026-12-02T21:30:03+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-02T20:00:00+01:00",
-      "series": "THE OUTBOUND",
-      "title": "Someone told me to stop. I wouldn't. It cost us most of our water.",
-      "url": "/outbound/"
-    },
     {
       "at": "2026-12-03T22:00:00+01:00",
       "series": "Pip’s Late Show",
