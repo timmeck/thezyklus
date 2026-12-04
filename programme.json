@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-04T19:20:04+01:00",
+  "asOf": "2026-12-04T21:30:04+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-04T20:00:00+01:00",
-      "series": "ZYKLUS · Anime",
-      "title": "They said I killed him. At 1:20 a.m., he knocked on my door.",
-      "url": "/zyklus/"
-    },
     {
       "at": "2026-12-05T22:00:00+01:00",
       "series": "Pip’s Late Show",
