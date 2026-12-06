@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-06T19:20:06+01:00",
+  "asOf": "2026-12-06T21:30:08+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-06T21:00:00+01:00",
-      "series": "Please Mind the Sofa",
-      "title": "The collector came for the booth. He stayed for Grandma's soup.",
-      "url": "/sofa/"
-    },
     {
       "at": "2026-12-07T17:00:00+01:00",
       "series": "MARS",
