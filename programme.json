@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-09T19:20:05+01:00",
+  "asOf": "2026-12-09T21:30:05+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-09T20:00:00+01:00",
-      "series": "THE OUTBOUND",
-      "title": "A machine was reeling our boat in. Our drinking water was the only way out.",
-      "url": "/outbound/"
-    },
     {
       "at": "2026-12-09T22:00:00+01:00",
       "series": "Victory Window",
