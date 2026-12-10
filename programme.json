@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-09T21:30:05+01:00",
+  "asOf": "2026-12-10T17:20:05+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-09T22:00:00+01:00",
-      "series": "Victory Window",
-      "title": "TV said our cadets came home without a scratch. Our lamp had met a rock.",
-      "url": "/victory-window/"
-    },
     {
       "at": "2026-12-10T22:00:00+01:00",
       "series": "Pip’s Late Show",
