@@ -1,37 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-10T21:30:05+01:00",
+  "asOf": "2026-12-13T17:20:07+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-10T22:00:00+01:00",
-      "series": "Pip’s Late Show",
-      "title": "She kept the taped glove for 56 years. He remembered it in two words.",
-      "url": "/late-show/"
-    },
-    {
-      "at": "2026-12-11T18:00:00+01:00",
-      "series": "BRACKS · The fights",
-      "title": "Five years ago I won a room and never said what I did with it. Tonight he knows.",
-      "url": "/bracks-manga/"
-    },
-    {
-      "at": "2026-12-11T20:00:00+01:00",
-      "series": "ZYKLUS · Anime",
-      "title": "A man lifted my lid and looked right at me. He wrote down curtains.",
-      "url": "/zyklus/"
-    },
-    {
-      "at": "2026-12-11T22:00:00+01:00",
-      "series": "Victory Window",
-      "title": "TV filled the Belt with gold rocks. Ours had one rock, and we hit it.",
-      "url": "/victory-window/"
-    },
-    {
-      "at": "2026-12-12T22:00:00+01:00",
-      "series": "Pip’s Late Show",
-      "title": "She built TV's packed gold Belt. Every night she secretly cleared a lane.",
-      "url": "/late-show/"
-    },
     {
       "at": "2026-12-13T21:00:00+01:00",
       "series": "Please Mind the Sofa",
