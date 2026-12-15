@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-14T21:30:03+01:00",
+  "asOf": "2026-12-15T17:20:04+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-14T22:00:00+01:00",
-      "series": "Victory Window",
-      "title": "TV said one shot saved twelve miners. That shot turned their door into a blade.",
-      "url": "/victory-window/"
-    },
     {
       "at": "2026-12-15T22:00:00+01:00",
       "series": "Pip’s Late Show",
