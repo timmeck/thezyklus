@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-16T19:20:04+01:00",
+  "asOf": "2026-12-16T21:30:04+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-16T20:00:00+01:00",
-      "series": "THE OUTBOUND",
-      "title": "My claw jammed their wheel as our ice broke. One word would have cut us free.",
-      "url": "/outbound/"
-    },
     {
       "at": "2026-12-16T22:00:00+01:00",
       "series": "Victory Window",
