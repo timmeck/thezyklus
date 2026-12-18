@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-18T19:20:05+01:00",
+  "asOf": "2026-12-18T21:30:05+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-18T20:00:00+01:00",
-      "series": "ZYKLUS · Anime",
-      "title": "Three men came for me with lamps. I swam into the dark. A knock led me out.",
-      "url": "/zyklus/"
-    },
     {
       "at": "2026-12-18T22:00:00+01:00",
       "series": "Victory Window",
