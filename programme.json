@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-17T21:30:05+01:00",
+  "asOf": "2026-12-18T17:20:06+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-17T22:00:00+01:00",
-      "series": "Pip’s Late Show",
-      "title": "Mars nearly watched us get crushed live. He gave them 40 seconds of static.",
-      "url": "/late-show/"
-    },
     {
       "at": "2026-12-18T18:00:00+01:00",
       "series": "BRACKS · The fights",
