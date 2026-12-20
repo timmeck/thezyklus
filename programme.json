@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-20T19:20:05+01:00",
+  "asOf": "2026-12-20T21:30:04+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-20T21:00:00+01:00",
-      "series": "Please Mind the Sofa",
-      "title": "Her complaint line was too quiet. Then her husband complained about himself.",
-      "url": "/sofa/"
-    },
     {
       "at": "2026-12-21T17:00:00+01:00",
       "series": "MARS",
