@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-23T19:20:05+01:00",
+  "asOf": "2026-12-23T21:30:08+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-23T20:00:00+01:00",
-      "series": "THE OUTBOUND",
-      "title": "Our pump starved their food stream and trapped a worker. We poured our water back.",
-      "url": "/outbound/"
-    },
     {
       "at": "2026-12-23T22:00:00+01:00",
       "series": "Victory Window",
