@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-25T19:20:05+01:00",
+  "asOf": "2026-12-25T21:30:05+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-25T20:00:00+01:00",
-      "series": "ZYKLUS · Anime",
-      "title": "I lied to the only man protecting me. At the scale, he lied for us.",
-      "url": "/zyklus/"
-    },
     {
       "at": "2026-12-25T22:00:00+01:00",
       "series": "Victory Window",
