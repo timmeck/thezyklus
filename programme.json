@@ -1,13 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-30T19:20:05+01:00",
+  "asOf": "2026-12-30T21:30:06+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-30T20:00:00+01:00",
-      "series": "THE OUTBOUND",
-      "title": "We traced a false alarm behind our wall. It led to a door someone was opening.",
-      "url": "/outbound/"
-    },
     {
       "at": "2026-12-30T22:00:00+01:00",
       "series": "Victory Window",
