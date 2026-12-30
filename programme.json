@@ -1,25 +1,7 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-27T21:30:04+01:00",
+  "asOf": "2026-12-30T17:20:05+01:00",
   "upcoming": [
-    {
-      "at": "2026-12-28T17:00:00+01:00",
-      "series": "MARS",
-      "title": "Someone Was Knocking Inside a Spinning Wreck. We Had Twenty Minutes. [Manga Dub]",
-      "url": "/mars/"
-    },
-    {
-      "at": "2026-12-28T22:00:00+01:00",
-      "series": "Victory Window",
-      "title": "TV rebuilt our landing on a foam Earth. We never landed. A man inside held it up.",
-      "url": "/victory-window/"
-    },
-    {
-      "at": "2026-12-29T22:00:00+01:00",
-      "series": "Pip’s Late Show",
-      "title": "My friend sat on a foam Earth on live TV. Our guest was inside, holding it up.",
-      "url": "/late-show/"
-    },
     {
       "at": "2026-12-30T20:00:00+01:00",
       "series": "THE OUTBOUND",
