@@ -1,13 +1,6 @@
 {
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-31T21:30:05+01:00",
-  "upcoming": [
-    {
-      "at": "2026-12-31T22:00:00+01:00",
-      "series": "Pip’s Late Show",
-      "title": "He cut thirteen medals for his guests. The fourteenth went to whoever's listening.",
-      "url": "/late-show/"
-    }
-  ],
+  "asOf": "2027-01-01T17:20:04+01:00",
+  "upcoming": [],
   "note": "Upcoming = episodes actually scheduled on YouTube. Weekly grid = regular slots."
 }
